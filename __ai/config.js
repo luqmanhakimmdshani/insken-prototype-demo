@@ -1,1 +1,1 @@
-﻿window.INSKEN_API = '';  // set by publish/start-public.ps1
+﻿window.INSKEN_API = 'https://deem-manatee-mundane.ngrok-free.dev';  // set by publish/start-public.ps1
