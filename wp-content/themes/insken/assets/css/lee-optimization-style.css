@@ -1,0 +1,52 @@
+.page-id-234 .eltdf-content {
+   background-color: #007484;
+}
+
+.page-id-234 .eltdf-content .eltdf-content-inner>.eltdf-container>.eltdf-container-inner,
+.page-id-234 .eltdf-content .eltdf-content-inner>.eltdf-full-width>.eltdf-full-width-inner {
+   padding: 0 0 0 0;
+}
+
+.page-id-234 .eltdf-content .eltdf-content-inner>.eltdf-container>.eltdf-container-inner,
+.page-id-234 .eltdf-content .eltdf-content-inner>.eltdf-full-width>.eltdf-full-width-inner {
+   padding: 0 0 0 0;
+}
+
+.page-id-234 .eltdf-page-header .eltdf-menu-area {
+   background-color: rgba(0, 0, 0, 0);
+   height: 83px !important;
+}
+
+.eltdf-st-loader .eltdf-rotate-circles>div,
+.eltdf-st-loader .pulse,
+.eltdf-st-loader .double_pulse .double-bounce1,
+.eltdf-st-loader .double_pulse .double-bounce2,
+.eltdf-st-loader .cube,
+.eltdf-st-loader .rotating_cubes .cube1,
+.eltdf-st-loader .rotating_cubes .cube2,
+.eltdf-st-loader .stripes>div,
+.eltdf-st-loader .wave>div,
+.eltdf-st-loader .two_rotating_circles .dot1,
+.eltdf-st-loader .two_rotating_circles .dot2,
+.eltdf-st-loader .five_rotating_circles .container1>div,
+.eltdf-st-loader .five_rotating_circles .container2>div,
+.eltdf-st-loader .five_rotating_circles .container3>div,
+.eltdf-st-loader .atom .ball-1:before,
+.eltdf-st-loader .atom .ball-2:before,
+.eltdf-st-loader .atom .ball-3:before,
+.eltdf-st-loader .atom .ball-4:before,
+.eltdf-st-loader .clock .ball:before,
+.eltdf-st-loader .mitosis .ball,
+.eltdf-st-loader .lines .line1,
+.eltdf-st-loader .lines .line2,
+.eltdf-st-loader .lines .line3,
+.eltdf-st-loader .lines .line4,
+.eltdf-st-loader .fussion .ball,
+.eltdf-st-loader .fussion .ball-1,
+.eltdf-st-loader .fussion .ball-2,
+.eltdf-st-loader .fussion .ball-3,
+.eltdf-st-loader .fussion .ball-4,
+.eltdf-st-loader .wave_circles .ball,
+.eltdf-st-loader .pulse_circles .ball {
+   background-color: #1d4581;
+}

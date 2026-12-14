@@ -1,0 +1,213 @@
+/* search filter version 3.1 */
+/* ------------------------- */
+/* search box */
+.search-filter-input-text svg {
+  display: none;
+}
+.search-filter-input-text {
+  width: 100%;
+  border-radius: 0 !important;
+  border: 1px solid #585858;
+  padding: 2px 16px;
+}
+.search-filter-input-text__input,
+.search-filter-input-text__input::placeholder {
+  font-size: 14px !important;
+  color: #000 !important;
+  letter-spacing: 0.4px;
+}
+/* checkbox box */
+.search-filter-field--type-choice {
+  border: 1px solid #585858;
+  padding: 25px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.search-filter-field--type-choice .search-filter-label {
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.search-filter-field--type-choice span {
+  font-weight: 200;
+}
+/* adjust tick and tick box */
+.search-filter-input-checkbox__control svg {
+  display: none;
+}
+.search-filter-input-checkbox__input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.search-filter-input-checkbox__container {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.search-filter-input-checkbox__control {
+  position: relative;
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+.search-filter-input-checkbox__control::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid #7a7a7a;
+  border-radius: 4px;
+  background: #fff;
+  box-sizing: border-box;
+}
+.search-filter-input-checkbox__control::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: -1px;
+  width: 5px;
+  height: 9px;
+  border: solid #000;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  opacity: 0;
+}
+.search-filter-input-checkbox__input:checked
+  + .search-filter-input-checkbox__container
+  .search-filter-input-checkbox__control::after {
+  opacity: 1;
+}
+/* hide on mobile */
+@media (max-width: 767px) {
+  /* .search-filter-field--type-choice {
+    display: none;
+  } */
+  .page-id-18294
+    .directory_tab
+    > .vc_tta-panels-container
+    > .vc_tta-panels
+    > .vc_tta-panel,
+  .page-id-18294 .vc_tta.vc_tta-accordion .vc_tta-tabs-container,
+  .page-id-18294 .vc_tta.vc_tta-tabs .vc_tta-tabs-container {
+    display: block !important;
+  }
+  .search-filter-field--type-choice:last-child {
+    margin-bottom: 50px !important;
+  }
+  .mobile-filter-hidden {
+    display: none !important;
+  }
+  .search-filter-field--type-choice span {
+    font-size: 14px;
+    padding-left: 0;
+  }
+  .search-filter-field--type-choice
+    .search-filter-input-checkbox
+    .search-filter-input-group {
+    width: auto;
+  }
+}
+@media (max-width: 300px) {
+  .search-filter-field--type-choice span {
+    font-size: 12px;
+  }
+}
+
+/* Hide tab panels only during restore (prevents flicker) */
+.force-tab-restore .vc_tta-panels {
+  visibility: hidden;
+}
+
+/* =====================================
+   Direktori Page Preloader
+===================================== */
+#direktori-preloader {
+  position: fixed;
+  inset: 0;
+  background: #ffffff;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#direktori-preloader .spinner {
+  width: 42px;
+  height: 42px;
+  border: 4px solid #ddd;
+  border-top-color: #b69562;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Hide page content while loading */
+body.direktori-loading {
+  overflow: hidden;
+}
+
+body.direktori-loading .vc_tta-container {
+  visibility: hidden;
+}
+/* =====================================
+   Search & Filter "Press Enter" Hint
+   Scoped to filter-column only
+===================================== */
+/* Scoped ONLY to Search & Filter text input */
+.filter-column .search-filter-input-text {
+  position: relative;
+}
+
+.filter-column .sf-enter-bubble {
+  position: absolute;
+  right: 12px;
+  top: 4px;
+  background: #b69562 !important;
+  color: #fff !important;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 1px;
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+  pointer-events: none;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+/* Arrow */
+/* .filter-column .sf-enter-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  right: 16px;
+  border-width: 6px 6px 0 6px;
+  border-style: solid;
+  border-color: #b69562 transparent transparent transparent;
+} */
+
+.filter-column .sf-enter-bubble.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.filter-column .search-filter-input-text {
+  overflow: visible !important;
+}
+.filter-column .search-filter-input-text__input {
+  max-width: 60% !important;
+  margin-left: -40% !important;
+}
+
+/* fix chaty */
+#chaty-widget-_1 .chaty-i-trigger .chaty-channel .chaty-svg .widget-fa-icon {
+  line-height: 54px;
+  font-size: 27px;
+}
